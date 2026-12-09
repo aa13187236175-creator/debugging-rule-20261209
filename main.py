@@ -8,9 +8,9 @@ Writes a single debugging rule (200 characters or fewer) to
 import os
 
 LINE = ("When a bug only shows up sometimes, stop guessing and make it "
-        "fail on demand: shrink the input, freeze the clock, seed the "
-        "RNG, loop it until it breaks — a bug you can reproduce is a "
-        "bug half fixed.")
+        "fail on demand: shrink the input, freeze time, seed the "
+        "random, loop it until it breaks — a bug you can reproduce is "
+        "a bug half fixed.")
 
 
 def main():
